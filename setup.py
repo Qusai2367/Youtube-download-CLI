@@ -10,7 +10,7 @@ setup(
     ],
     entry_points={
         'console_scripts': [
-            'lib = main:main', 
+            'youtube = main:main', 
         ],
     },
 )

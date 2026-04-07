@@ -31,7 +31,7 @@ python main.py
 Or if installed as a package:
 
 ```bash
-lib
+youtube
 ```
 
 Enter the YouTube video or playlist URL when prompted. The download will start and save files to the `download` folder.
